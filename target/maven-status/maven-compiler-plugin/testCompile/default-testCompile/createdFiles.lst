@@ -1,0 +1,4 @@
+com\demo\e2e\questions\TextOf.class
+com\demo\e2e\questions\CheckTitle.class
+com\demo\e2e\questions\IsVisible.class
+com\demo\e2e\questions\PageTitle.class

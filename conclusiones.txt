@@ -1,0 +1,1 @@
+El proyecto permite automatizar el flujo E2E de Demoblaze y genera reportes en target/site/serenity/index.html.
